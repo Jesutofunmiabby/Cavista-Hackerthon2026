@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GeneShield - Hereditary Cancer Risk AI Health Companion
 
 GeneShield is a web app that uses **machine learning** and **AI chat** to help users understand their hereditary cancer risks. It analyses family history, lifestyle, and health data to generate personalised risk scores, screening recommendations, and prevention plans.
@@ -169,3 +170,7 @@ python app.py
 ---
 
 Built for the Cavista Hackathon.
+=======
+# Cavista-Hackerthon2026
+Oor source code is attached below
+>>>>>>> 1982e7cc506c67410048890fe215aed0ddf8a5cd
